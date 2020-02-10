@@ -5,8 +5,7 @@ Här kan du hitta __all möjlig information__, exempelvis combos, advancerade st
 Frågor:
 Vad är huvudstaden i Mikronesien?
 Hur många Kungar har Tongariket?
-Vilket av följande länder finns _inte_?: Guinea-Bissau, Papua Nya Guinea, Guineaöarna och Sao Tome, Ekvatorialguinea och Guinea.
-
+Vilket av följande länder finns _inte_? Guinea-Bissau, Papua Nya Guinea, Guineaöarna och Sao Tome, Ekvatorialguinea, Guinea.
 
 
 
